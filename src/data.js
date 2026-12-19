@@ -53,56 +53,55 @@ export const PROJECTS = [
     image: '/projects/auralis.webp',
   },
   {
-    name: 'DBLens',
-    kicker: 'DEVELOPER TOOLING / DATA VIZ',
-    blurb:
-      'Interactive database visualization tool that turns SQL schemas into draggable, animated ER diagrams — with relationship mapping, PostgreSQL introspection, AI-powered schema queries, and 3D visualization.',
-    tech: ['Next.js', 'TypeScript', 'Express', 'PostgreSQL', 'Three.js', 'Gemini AI'],
-    live: 'https://dblens-client.vercel.app/',
-    github: 'https://github.com/simba12-gif/dblens',
-    image: '/projects/dblens.webp',
-  },
-  {
     name: 'LeadForge',
-    kicker: 'AI PRODUCT / MERN',
-    blurb:
-      'AI-powered lead generation platform that streamlines prospect discovery, lead management, and personalized outreach using intelligent filtering and OpenAI-powered content generation.',
-    tech: ['MERN Stack', 'OpenAI API', 'Tailwind CSS'],
+    kicker: 'LEAD SCORING / AUTOMATION',
+    blurb: 'A Python pipeline that enriched and scored 291 enterprise AI leads using nine signals, then drafted personalized email and LinkedIn messages. LeadForge placed third at ThinkRoot × Vortex ’26.',
+    tech: ['Python', 'Clay', 'GPT-4o', 'n8n'],
     live: 'https://leadforge-three-tau.vercel.app/',
     github: 'https://github.com/simba12-gif/LeadForge',
     image: '/projects/leadforge.webp',
   },
   {
-    name: 'TrustFix',
-    kicker: 'MARKETPLACE / FULL STACK',
-    blurb:
-      'Full-stack local service marketplace connecting customers and providers through role-based dashboards — booking, availability tracking, reviews, complaints, auth, and REST APIs.',
-    tech: ['Flask', 'Python', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
-    live: 'https://trustfix-tiut.onrender.com/',
-    github: 'https://github.com/simba12-gif/TrustFix',
-    image: '/projects/trustfix.webp',
+    name: 'Skin Disease Classification',
+    kicker: 'COMPUTER VISION / DEEP LEARNING',
+    blurb: 'An experimental image classifier for 22 skin disease categories. It combines EfficientNet-B0 features with filters at three scales and channel attention to capture patterns of different sizes.',
+    tech: ['Python', 'PyTorch', 'EfficientNet-B0'],
+    github: 'https://github.com/simba12-gif/skin-disease-classification',
+    image: '/projects/skin-classifier.svg',
   },
 ]
 
-// "Some numbers I'm proud of" (About section). LeetCode / GitHub figures are
-// snapshots fetched 2026-09-13 — LeetCode blocks client-side CORS, so a static
-// site can't refresh them live. Update occasionally:
-//   LeetCode: https://leetcode.com/u/harshita404  ·  GitHub: github.com/simba12-gif
+// Curated display order for Behind the Code.
+export const REPOSITORIES = {
+  auralisAI: 'AI sales coach',
+  MindFlow: 'Student wellness dashboard',
+  dblens: 'DBLens · SQL visualization',
+  TrustFix: 'Local services marketplace',
+  'skin-disease-classification': 'Skin Disease Classification',
+  LeadForge: 'Lead scoring and outreach',
+  MedVerify: 'Document verification',
+}
+
+// Verified fallbacks for first load and offline use.
 export const NUMBERS = [
   {
-    value: '343',
+    provider: 'leetcode',
+    verified: '2026-12-19',
+    value: '402',
     label: 'LeetCode problems solved',
-    note: '153 easy · 164 medium · 26 hard',
+    note: '169 easy · 197 medium · 36 hard',
   },
   {
-    value: '10',
+    provider: 'github',
+    verified: '2026-12-19',
+    value: '15',
     label: 'GitHub repositories',
-    note: 'public & shipping',
+    note: 'Public repositories',
   },
   {
     value: String(PROJECTS.length).padStart(2, '0'),
-    label: 'Projects built',
-    note: 'full stack & generative AI',
+    label: 'Featured projects',
+    note: 'Full stack & applied AI',
   },
   {
     value: String(SKILL_GROUPS.flatMap((g) => g.skills).length),
